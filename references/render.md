@@ -20,7 +20,7 @@ python3 scripts/pack.py --demo --out demo.html
 python3 scripts/render.py story.html story.mp4 --width 1920 --fps 30
 ```
 
-**定制动画。** 能写代码时可直接扩展 HTML 内的 world、art、score，或用其他本地动画引擎。既有的 16:9 有声动画若第一帧已经是原画、末尾也回到原画，可复用包装脚本。它只加 2.8 秒同首帧题名和约 7.8 秒获取演示，不会替你把整部视频改造成描边动画。保持输入帧率，输入和输出分开。
+**定制动画。** 能写代码时可直接扩展 HTML 内的 world、art、score，或用其他本地动画引擎。既有的 16:9 有声动画若第一帧已经是原画、末尾也回到原画，可复用包装脚本。它只加 2.8 秒同首帧题名和16 秒带中文口播的分享演示，不会替你把整部视频改造成描边动画。保持输入帧率，输入和输出分开。
 
 ```sh
 python3 scripts/finish.py story-without-title.mp4 final.mp4 --title "云的口袋" --title-at 800 135 --fps 60
