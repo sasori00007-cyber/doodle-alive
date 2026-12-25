@@ -1,4 +1,4 @@
 interface:
   display_name: "画里来 · 让孩子的画动起来"
-  short_description: "从孩子的手绘照片出发，描边、拆层、演一场无对白的音乐绘本，再回到原画。"
+  short_description: "从孩子的手绘照片出发，用分层绘画或 3D 建模，演一场有对白和配乐的动画故事，再回到原画。"
   default_prompt: "用 $doodle-alive 把这张画做成有故事的音乐动画。先问片名和画里有什么特别的设定。"
